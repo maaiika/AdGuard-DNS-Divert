@@ -1,5 +1,5 @@
 # AdGuard Home DNS 分流配置 - 白名单模式（逐条规则）
-# 自动生成于 2026-12-22 13:40:30
+# 自动生成于 2026-12-23 12:54:04
 # 白名单模式：命中国内域名走国内DNS，其他走国外DNS
 # 包含自定义域名DNS规则
 
@@ -73,7 +73,7 @@ https://dns.aa.net.uk/dns-query
 [/youku.com/]https://dns.alidns.com/dns-query
 
 #==================================================
-# 国内域名规则（共 108113 个域名，逐条规则）
+# 国内域名规则（共 108065 个域名，逐条规则）
 # 已排除 27 个自定义DNS域名（含通配符模糊覆盖）
 #==================================================
 [/0.xn--czrs0t/]127.0.0.1:153
@@ -613,7 +613,6 @@ https://dns.aa.net.uk/dns-query
 [/0577-it.com/]127.0.0.1:153
 [/0577365.net/]127.0.0.1:153
 [/0577cnw.com/]127.0.0.1:153
-[/0577gyy.com/]127.0.0.1:153
 [/0577home.net/]127.0.0.1:153
 [/0577hr.com/]127.0.0.1:153
 [/0577job.com/]127.0.0.1:153
@@ -2300,7 +2299,6 @@ https://dns.aa.net.uk/dns-query
 [/191game.com/]127.0.0.1:153
 [/192ly.com/]127.0.0.1:153
 [/192sm.com/]127.0.0.1:153
-[/1934xjzy.com/]127.0.0.1:153
 [/1937china.com/]127.0.0.1:153
 [/1937cn.com/]127.0.0.1:153
 [/1937nanjing.org/]127.0.0.1:153
@@ -2333,7 +2331,6 @@ https://dns.aa.net.uk/dns-query
 [/198game.net/]127.0.0.1:153
 [/199.xn--vhquv/]127.0.0.1:153
 [/1990i.com/]127.0.0.1:153
-[/199238.vip/]127.0.0.1:153
 [/199508.com/]127.0.0.1:153
 [/199604.com/]127.0.0.1:153
 [/1997sty.com/]127.0.0.1:153
@@ -2458,7 +2455,6 @@ https://dns.aa.net.uk/dns-query
 [/1mushroom.com/]127.0.0.1:153
 [/1mutian.com/]127.0.0.1:153
 [/1mxian.com/]127.0.0.1:153
-[/1n1v97c96h.com/]127.0.0.1:153
 [/1nami.com/]127.0.0.1:153
 [/1nfinite.ai/]127.0.0.1:153
 [/1nmob.com/]127.0.0.1:153
@@ -2649,7 +2645,6 @@ https://dns.aa.net.uk/dns-query
 [/21cake.com/]127.0.0.1:153
 [/21cccc.com/]127.0.0.1:153
 [/21ccnn.com/]127.0.0.1:153
-[/21cd.com/]127.0.0.1:153
 [/21cloudbox.com/]127.0.0.1:153
 [/21cn.com/]127.0.0.1:153
 [/21cn.net/]127.0.0.1:153
@@ -2928,7 +2923,6 @@ https://dns.aa.net.uk/dns-query
 [/25ku.com/]127.0.0.1:153
 [/25nc.com/]127.0.0.1:153
 [/25pp.com/]127.0.0.1:153
-[/25q7ekcc67.com/]127.0.0.1:153
 [/25rk.com/]127.0.0.1:153
 [/25tmw.com/]127.0.0.1:153
 [/25un.com/]127.0.0.1:153
@@ -3136,7 +3130,6 @@ https://dns.aa.net.uk/dns-query
 [/2tt.net/]127.0.0.1:153
 [/2tubaobao.xyz/]127.0.0.1:153
 [/2tx.com/]127.0.0.1:153
-[/2umj.com/]127.0.0.1:153
 [/2v8d.com/]127.0.0.1:153
 [/2v9t3xf9z2.com/]127.0.0.1:153
 [/2w.com/]127.0.0.1:153
@@ -5148,7 +5141,6 @@ https://dns.aa.net.uk/dns-query
 [/51yanwang.com/]127.0.0.1:153
 [/51yey.com/]127.0.0.1:153
 [/51yhdai.com/]127.0.0.1:153
-[/51yhzp.com/]127.0.0.1:153
 [/51yidun.com/]127.0.0.1:153
 [/51yilu.com/]127.0.0.1:153
 [/51yip.com/]127.0.0.1:153
@@ -5669,7 +5661,6 @@ https://dns.aa.net.uk/dns-query
 [/56360.com/]127.0.0.1:153
 [/564.cc/]127.0.0.1:153
 [/5648.cc/]127.0.0.1:153
-[/56506666.com/]127.0.0.1:153
 [/5654.com/]127.0.0.1:153
 [/565882.com/]127.0.0.1:153
 [/56597.vip/]127.0.0.1:153
@@ -6575,7 +6566,6 @@ https://dns.aa.net.uk/dns-query
 [/6diy.com/]127.0.0.1:153
 [/6ds.me/]127.0.0.1:153
 [/6dsdcms.com/]127.0.0.1:153
-[/6du.in/]127.0.0.1:153
 [/6duoyu.com/]127.0.0.1:153
 [/6eat.com/]127.0.0.1:153
 [/6edigital.com/]127.0.0.1:153
@@ -9395,7 +9385,6 @@ https://dns.aa.net.uk/dns-query
 [/ahgssh.com/]127.0.0.1:153
 [/ahguangbo.com/]127.0.0.1:153
 [/ahgyrn.com/]127.0.0.1:153
-[/ahgzedu.com/]127.0.0.1:153
 [/ahhaige.com/]127.0.0.1:153
 [/ahhanmi.com/]127.0.0.1:153
 [/ahhaoze.com/]127.0.0.1:153
@@ -9597,7 +9586,6 @@ https://dns.aa.net.uk/dns-query
 [/aibaoxian.com/]127.0.0.1:153
 [/aibase.com/]127.0.0.1:153
 [/aibeike.com/]127.0.0.1:153
-[/aibiaomei.com/]127.0.0.1:153
 [/aibiaow.com/]127.0.0.1:153
 [/aibilun.com/]127.0.0.1:153
 [/aibo123.com/]127.0.0.1:153
@@ -10098,6 +10086,7 @@ https://dns.aa.net.uk/dns-query
 [/aixuejun.com/]127.0.0.1:153
 [/aixuekku.com/]127.0.0.1:153
 [/aixuetang.com/]127.0.0.1:153
+[/aixuex8.com/]127.0.0.1:153
 [/aixuexi.com/]127.0.0.1:153
 [/aixyy.com/]127.0.0.1:153
 [/aixzu.com/]127.0.0.1:153
@@ -11372,7 +11361,6 @@ https://dns.aa.net.uk/dns-query
 [/apichina.com/]127.0.0.1:153
 [/apicloud.com/]127.0.0.1:153
 [/apicx.asia/]127.0.0.1:153
-[/apifabric.net/]127.0.0.1:153
 [/apifox.com/]127.0.0.1:153
 [/apifoxmock.com/]127.0.0.1:153
 [/apigateway.info/]127.0.0.1:153
@@ -11961,7 +11949,6 @@ https://dns.aa.net.uk/dns-query
 [/atcc360.com/]127.0.0.1:153
 [/atchip.com/]127.0.0.1:153
 [/atcloudbox.com/]127.0.0.1:153
-[/atcontainer.com/]127.0.0.1:153
 [/atcpu.com/]127.0.0.1:153
 [/atengyun.com/]127.0.0.1:153
 [/aterminal.net/]127.0.0.1:153
@@ -13294,7 +13281,6 @@ https://dns.aa.net.uk/dns-query
 [/baoshuo.ren/]127.0.0.1:153
 [/baoshuo.xyz/]127.0.0.1:153
 [/baosight.com/]127.0.0.1:153
-[/baosiwushidhex.work/]127.0.0.1:153
 [/baosteel.com/]127.0.0.1:153
 [/baosteel.info/]127.0.0.1:153
 [/baosteelpackaging.com/]127.0.0.1:153
@@ -13577,7 +13563,6 @@ https://dns.aa.net.uk/dns-query
 [/bcisz.org/]127.0.0.1:153
 [/bcitb.com/]127.0.0.1:153
 [/bcjkcloud.com/]127.0.0.1:153
-[/bclcraft.com/]127.0.0.1:153
 [/bcmcdn.com/]127.0.0.1:153
 [/bcmonomial.xyz/]127.0.0.1:153
 [/bcn.cc/]127.0.0.1:153
@@ -15264,7 +15249,6 @@ https://dns.aa.net.uk/dns-query
 [/bjpcyd.com/]127.0.0.1:153
 [/bjpfh.com/]127.0.0.1:153
 [/bjpifu.com/]127.0.0.1:153
-[/bjpinweixuan.com/]127.0.0.1:153
 [/bjpmhyxh.com/]127.0.0.1:153
 [/bjpowernode.com/]127.0.0.1:153
 [/bjppa.com/]127.0.0.1:153
@@ -16106,7 +16090,6 @@ https://dns.aa.net.uk/dns-query
 [/boway.com/]127.0.0.1:153
 [/boweifeng.com/]127.0.0.1:153
 [/bowenkj.com/]127.0.0.1:153
-[/bowerp.com/]127.0.0.1:153
 [/bowok.com/]127.0.0.1:153
 [/bowu66.com/]127.0.0.1:153
 [/box-anchor.com/]127.0.0.1:153
@@ -16324,7 +16307,6 @@ https://dns.aa.net.uk/dns-query
 [/bsh-tech.com/]127.0.0.1:153
 [/bsh.com/]127.0.0.1:153
 [/bshare.com/]127.0.0.1:153
-[/bshark.com/]127.0.0.1:153
 [/bshgem.com/]127.0.0.1:153
 [/bshmzx.com/]127.0.0.1:153
 [/bshsrl.com/]127.0.0.1:153
@@ -17002,7 +16984,6 @@ https://dns.aa.net.uk/dns-query
 [/c4ys.com/]127.0.0.1:153
 [/c4yx.com/]127.0.0.1:153
 [/c50forum.com/]127.0.0.1:153
-[/c54sauo3y85m2g.com/]127.0.0.1:153
 [/c5b6bpoq7q.world/]127.0.0.1:153
 [/c5game.com/]127.0.0.1:153
 [/c5iot.com/]127.0.0.1:153
@@ -17043,7 +17024,6 @@ https://dns.aa.net.uk/dns-query
 [/ca168.com/]127.0.0.1:153
 [/ca315.com/]127.0.0.1:153
 [/ca39.com/]127.0.0.1:153
-[/ca9ce6rv872ce1.com/]127.0.0.1:153
 [/caa86.org/]127.0.0.1:153
 [/caaa-spacechina.com/]127.0.0.1:153
 [/caaad.com/]127.0.0.1:153
@@ -19160,7 +19140,6 @@ https://dns.aa.net.uk/dns-query
 [/chaping.tv/]127.0.0.1:153
 [/chappell1811.com/]127.0.0.1:153
 [/char123.com/]127.0.0.1:153
-[/charcaius.com/]127.0.0.1:153
 [/charge-mobile.com/]127.0.0.1:153
 [/chargedot.com/]127.0.0.1:153
 [/chargerlink.com/]127.0.0.1:153
@@ -30482,7 +30461,6 @@ https://dns.aa.net.uk/dns-query
 [/elemecdn.com/]127.0.0.1:153
 [/element-plus.org/]127.0.0.1:153
 [/element3ds.com/]127.0.0.1:153
-[/elementaw.com/]127.0.0.1:153
 [/elementfresh.com/]127.0.0.1:153
 [/elenet.me/]127.0.0.1:153
 [/elephant-base.com/]127.0.0.1:153
@@ -30702,7 +30680,6 @@ https://dns.aa.net.uk/dns-query
 [/engz.net/]127.0.0.1:153
 [/enianteam.com/]127.0.0.1:153
 [/enicn.com/]127.0.0.1:153
-[/eniu.com/]127.0.0.1:153
 [/enjerr.com/]127.0.0.1:153
 [/enjlink.com/]127.0.0.1:153
 [/enjoy.link/]127.0.0.1:153
@@ -30759,6 +30736,7 @@ https://dns.aa.net.uk/dns-query
 [/ens4.com/]127.0.0.1:153
 [/enshide.com/]127.0.0.1:153
 [/enshijob.com/]127.0.0.1:153
+[/enshiparking.com/]127.0.0.1:153
 [/ensignworld.com/]127.0.0.1:153
 [/enstylement.com/]127.0.0.1:153
 [/ent001.com/]127.0.0.1:153
@@ -31235,7 +31213,6 @@ https://dns.aa.net.uk/dns-query
 [/europewatch.com/]127.0.0.1:153
 [/europewatch.com.hk/]127.0.0.1:153
 [/eursell.com/]127.0.0.1:153
-[/eusercenter.com/]127.0.0.1:153
 [/eusoftbank.com/]127.0.0.1:153
 [/euwan.com/]127.0.0.1:153
 [/euzw.net/]127.0.0.1:153
@@ -31262,7 +31239,6 @@ https://dns.aa.net.uk/dns-query
 [/evefashion.com/]127.0.0.1:153
 [/evening.me/]127.0.0.1:153
 [/event-lightning.com/]127.0.0.1:153
-[/eventown.com/]127.0.0.1:153
 [/events.pub/]127.0.0.1:153
 [/ever9527.com/]127.0.0.1:153
 [/everbox.net/]127.0.0.1:153
@@ -31327,7 +31303,6 @@ https://dns.aa.net.uk/dns-query
 [/ew80.com/]127.0.0.1:153
 [/ew80.net/]127.0.0.1:153
 [/ew80yun.com/]127.0.0.1:153
-[/ew9z.com/]127.0.0.1:153
 [/ewang.com/]127.0.0.1:153
 [/ewaninfo.com/]127.0.0.1:153
 [/ewarecomputer.com/]127.0.0.1:153
@@ -38148,7 +38123,6 @@ https://dns.aa.net.uk/dns-query
 [/gxbaidutg.com/]127.0.0.1:153
 [/gxbaikuang.com/]127.0.0.1:153
 [/gxbakj.com/]127.0.0.1:153
-[/gxbaozhiyue.com/]127.0.0.1:153
 [/gxbasic.com/]127.0.0.1:153
 [/gxbbwsw.com/]127.0.0.1:153
 [/gxbbwyl.com/]127.0.0.1:153
@@ -39650,7 +39624,6 @@ https://dns.aa.net.uk/dns-query
 [/gxzhenghua.com/]127.0.0.1:153
 [/gxzhenhang.com/]127.0.0.1:153
 [/gxzhgz.com/]127.0.0.1:153
-[/gxzhicui.com/]127.0.0.1:153
 [/gxzhihui.com/]127.0.0.1:153
 [/gxzhisai.com/]127.0.0.1:153
 [/gxzhiyuanxing.com/]127.0.0.1:153
@@ -42779,6 +42752,7 @@ https://dns.aa.net.uk/dns-query
 [/hfhuamei.com/]127.0.0.1:153
 [/hfi-health.com/]127.0.0.1:153
 [/hfish.net/]127.0.0.1:153
+[/hfjiyuan.com/]127.0.0.1:153
 [/hfjnxh.com/]127.0.0.1:153
 [/hfjscn.com/]127.0.0.1:153
 [/hfjsj.com/]127.0.0.1:153
@@ -46212,7 +46186,6 @@ https://dns.aa.net.uk/dns-query
 [/huyanbao.com/]127.0.0.1:153
 [/huyanjie.com/]127.0.0.1:153
 [/huyaos.com/]127.0.0.1:153
-[/huyaruanwen.com/]127.0.0.1:153
 [/huyatvns.com/]127.0.0.1:153
 [/huyayue.com/]127.0.0.1:153
 [/huyn.com/]127.0.0.1:153
@@ -50880,7 +50853,6 @@ https://dns.aa.net.uk/dns-query
 [/jiangidea.com/]127.0.0.1:153
 [/jiangjizhong.com/]127.0.0.1:153
 [/jianglinminingindustry.com/]127.0.0.1:153
-[/jiangmama.net/]127.0.0.1:153
 [/jiangmike.com/]127.0.0.1:153
 [/jiangmin.com/]127.0.0.1:153
 [/jiangnan-group.com/]127.0.0.1:153
@@ -51679,7 +51651,6 @@ https://dns.aa.net.uk/dns-query
 [/jinianri.com/]127.0.0.1:153
 [/jining.com/]127.0.0.1:153
 [/jiningcoal.com/]127.0.0.1:153
-[/jiniu.work/]127.0.0.1:153
 [/jiniutech.com/]127.0.0.1:153
 [/jinjia.com/]127.0.0.1:153
 [/jinjiang-group.com/]127.0.0.1:153
@@ -57303,6 +57274,7 @@ https://dns.aa.net.uk/dns-query
 [/lattecake.com/]127.0.0.1:153
 [/lattefinance.com/]127.0.0.1:153
 [/lattice.vip/]127.0.0.1:153
+[/lattoflex-cn.com/]127.0.0.1:153
 [/laungee.com/]127.0.0.1:153
 [/laupqc.com/]127.0.0.1:153
 [/laurelfilms.com/]127.0.0.1:153
@@ -59047,7 +59019,6 @@ https://dns.aa.net.uk/dns-query
 [/liulantao.com/]127.0.0.1:153
 [/liulian.com/]127.0.0.1:153
 [/liulianga.com/]127.0.0.1:153
-[/liuliangcanmou.com/]127.0.0.1:153
 [/liuliangdada.com/]127.0.0.1:153
 [/liulianggo.com/]127.0.0.1:153
 [/liuliangguo.com/]127.0.0.1:153
@@ -60721,7 +60692,6 @@ https://dns.aa.net.uk/dns-query
 [/lylme.com/]127.0.0.1:153
 [/lylxjxc.com/]127.0.0.1:153
 [/lymarathon.com/]127.0.0.1:153
-[/lymxj.com/]127.0.0.1:153
 [/lymy1684.com/]127.0.0.1:153
 [/lyngrhec.sbs/]127.0.0.1:153
 [/lynjoy.com/]127.0.0.1:153
@@ -61932,6 +61902,7 @@ https://dns.aa.net.uk/dns-query
 [/mczhihui.com/]127.0.0.1:153
 [/mczsok.com/]127.0.0.1:153
 [/mczwlt.net/]127.0.0.1:153
+[/mczytech.com/]127.0.0.1:153
 [/mczyz.com/]127.0.0.1:153
 [/mczz.net/]127.0.0.1:153
 [/md5ma.com/]127.0.0.1:153
@@ -63382,13 +63353,11 @@ https://dns.aa.net.uk/dns-query
 [/mk-yiliao.com/]127.0.0.1:153
 [/mk1688.shop/]127.0.0.1:153
 [/mk2048.com/]127.0.0.1:153
-[/mk5.xyz/]127.0.0.1:153
 [/mkadept.com/]127.0.0.1:153
 [/mkaq.org/]127.0.0.1:153
 [/mkb0898.com/]127.0.0.1:153
 [/mkbaobao.wang/]127.0.0.1:153
 [/mkf.com/]127.0.0.1:153
-[/mki7rxcwmfe7c.com/]127.0.0.1:153
 [/mkjump.com/]127.0.0.1:153
 [/mkkcn.com/]127.0.0.1:153
 [/mklimg.com/]127.0.0.1:153
@@ -63778,7 +63747,6 @@ https://dns.aa.net.uk/dns-query
 [/mokayuedu.com/]127.0.0.1:153
 [/moke.com/]127.0.0.1:153
 [/mokexapp.tv/]127.0.0.1:153
-[/mokeyjay.com/]127.0.0.1:153
 [/moko.cc/]127.0.0.1:153
 [/mokxing.com/]127.0.0.1:153
 [/molbase.com/]127.0.0.1:153
@@ -70490,7 +70458,6 @@ https://dns.aa.net.uk/dns-query
 [/pqyhigh.com/]127.0.0.1:153
 [/pqylow.com/]127.0.0.1:153
 [/pqymiddle.com/]127.0.0.1:153
-[/pqyvzr56aceitx.com/]127.0.0.1:153
 [/pqzhichan.com/]127.0.0.1:153
 [/pr020.com/]127.0.0.1:153
 [/pr027.com/]127.0.0.1:153
@@ -72575,7 +72542,6 @@ https://dns.aa.net.uk/dns-query
 [/qqq937.com/]127.0.0.1:153
 [/qqqiyemail.com/]127.0.0.1:153
 [/qqqiyeyouxiang.com/]127.0.0.1:153
-[/qqqmmm.com/]127.0.0.1:153
 [/qqrain.com/]127.0.0.1:153
 [/qqread.com/]127.0.0.1:153
 [/qqrizhi.com/]127.0.0.1:153
@@ -73606,7 +73572,6 @@ https://dns.aa.net.uk/dns-query
 [/rabbitpre.me/]127.0.0.1:153
 [/rabbitserve.com/]127.0.0.1:153
 [/rabschina.com/]127.0.0.1:153
-[/race604.com/]127.0.0.1:153
 [/racent.com/]127.0.0.1:153
 [/racetigertiming.com/]127.0.0.1:153
 [/rachina.org/]127.0.0.1:153
@@ -76945,7 +76910,6 @@ https://dns.aa.net.uk/dns-query
 [/senlinjimore.com/]127.0.0.1:153
 [/senmiaoliuxue.com/]127.0.0.1:153
 [/senmiaoschool.com/]127.0.0.1:153
-[/senmuse.com/]127.0.0.1:153
 [/senorsen.com/]127.0.0.1:153
 [/senpian.com/]127.0.0.1:153
 [/senra.me/]127.0.0.1:153
@@ -81813,7 +81777,6 @@ https://dns.aa.net.uk/dns-query
 [/studyfor.work/]127.0.0.1:153
 [/studyget.com/]127.0.0.1:153
 [/studygolang.com/]127.0.0.1:153
-[/studyhub.fun/]127.0.0.1:153
 [/studyingtours.com/]127.0.0.1:153
 [/studypay.com/]127.0.0.1:153
 [/studyquicks.com/]127.0.0.1:153
@@ -83035,7 +82998,6 @@ https://dns.aa.net.uk/dns-query
 [/sz-hyauto.com/]127.0.0.1:153
 [/sz-hzt.com/]127.0.0.1:153
 [/sz-iso.com/]127.0.0.1:153
-[/sz-jiahong.com/]127.0.0.1:153
 [/sz-jlc.co/]127.0.0.1:153
 [/sz-jlc.com/]127.0.0.1:153
 [/sz-jyd.net/]127.0.0.1:153
@@ -84330,7 +84292,6 @@ https://dns.aa.net.uk/dns-query
 [/taotoken.net/]127.0.0.1:153
 [/taotu8.net/]127.0.0.1:153
 [/taou.com/]127.0.0.1:153
-[/taourl.com/]127.0.0.1:153
 [/taoweng.site/]127.0.0.1:153
 [/taoxiangyoushu.com/]127.0.0.1:153
 [/taoxiaolu.com/]127.0.0.1:153
@@ -84580,7 +84541,6 @@ https://dns.aa.net.uk/dns-query
 [/tcping8.com/]127.0.0.1:153
 [/tcrcb.com/]127.0.0.1:153
 [/tcrcsc.com/]127.0.0.1:153
-[/tcs-y.com/]127.0.0.1:153
 [/tcsae.org/]127.0.0.1:153
 [/tcsasac.com/]127.0.0.1:153
 [/tcsdk.com/]127.0.0.1:153
@@ -85691,7 +85651,6 @@ https://dns.aa.net.uk/dns-query
 [/tianqihoubao.com/]127.0.0.1:153
 [/tianqiip.com/]127.0.0.1:153
 [/tianqijun.com/]127.0.0.1:153
-[/tianqilithium.com/]127.0.0.1:153
 [/tianqistatic.com/]127.0.0.1:153
 [/tianqiweiqi.com/]127.0.0.1:153
 [/tianqiyubao3.com/]127.0.0.1:153
@@ -92590,7 +92549,6 @@ https://dns.aa.net.uk/dns-query
 [/willwin91.com/]127.0.0.1:153
 [/wimetro.com/]127.0.0.1:153
 [/wimiar.com/]127.0.0.1:153
-[/win-haoxiang-win.com/]127.0.0.1:153
 [/win-man.com/]127.0.0.1:153
 [/win1032.com/]127.0.0.1:153
 [/win1064.com/]127.0.0.1:153
@@ -93641,7 +93599,6 @@ https://dns.aa.net.uk/dns-query
 [/wtobj.com/]127.0.0.1:153
 [/wtoip.com/]127.0.0.1:153
 [/wtojob.com/]127.0.0.1:153
-[/wtoutiao.com/]127.0.0.1:153
 [/wtown.com/]127.0.0.1:153
 [/wtqianming.com/]127.0.0.1:153
 [/wts999.com/]127.0.0.1:153
@@ -94202,7 +94159,6 @@ https://dns.aa.net.uk/dns-query
 [/wxpmc.com/]127.0.0.1:153
 [/wxq.today/]127.0.0.1:153
 [/wxqcgc.com/]127.0.0.1:153
-[/wxqxbxg.com/]127.0.0.1:153
 [/wxrb.com/]127.0.0.1:153
 [/wxrc.com/]127.0.0.1:153
 [/wxrcgz.com/]127.0.0.1:153
@@ -94792,7 +94748,6 @@ https://dns.aa.net.uk/dns-query
 [/xckssw.com/]127.0.0.1:153
 [/xckszx.com/]127.0.0.1:153
 [/xclawyers.org/]127.0.0.1:153
-[/xclient.info/]127.0.0.1:153
 [/xcloudbase.com/]127.0.0.1:153
 [/xcmad.com/]127.0.0.1:153
 [/xcmg-dkrob.com/]127.0.0.1:153
@@ -96114,7 +96069,6 @@ https://dns.aa.net.uk/dns-query
 [/xinchengbio.com/]127.0.0.1:153
 [/xinchengge13.com/]127.0.0.1:153
 [/xinchengyue.com/]127.0.0.1:153
-[/xincheping.com/]127.0.0.1:153
 [/xinchess.com/]127.0.0.1:153
 [/xinchong.com/]127.0.0.1:153
 [/xinchuanbo.com/]127.0.0.1:153
@@ -104528,7 +104482,6 @@ https://dns.aa.net.uk/dns-query
 [/zhangyupeng.com/]127.0.0.1:153
 [/zhangzepower.com/]127.0.0.1:153
 [/zhangzhao.me/]127.0.0.1:153
-[/zhangzhengfan.com/]127.0.0.1:153
 [/zhangzhongpei.com/]127.0.0.1:153
 [/zhangzhongyun.com/]127.0.0.1:153
 [/zhangzhuo.ltd/]127.0.0.1:153
@@ -105194,7 +105147,6 @@ https://dns.aa.net.uk/dns-query
 [/zhiyoubao.com/]127.0.0.1:153
 [/zhiyousx.com/]127.0.0.1:153
 [/zhiys.com/]127.0.0.1:153
-[/zhiyu-china.com/]127.0.0.1:153
 [/zhiyuan-robot.com/]127.0.0.1:153
 [/zhiyuanbang.com/]127.0.0.1:153
 [/zhiyuanshijie.com/]127.0.0.1:153
